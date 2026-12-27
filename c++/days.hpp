@@ -78,3 +78,5 @@
 #include "./2025/day-10.hpp"
 #include "./2025/day-11.hpp"
 #include "./2025/day-12.hpp"
+
+#include "./2026/day-1.hpp"
